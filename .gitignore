@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+.DS_Store
+.env
+.env.*
+!.env.example
+local/
+data/
+secrets/
+credentials*.json
+token*.json
+*.db
+*.sqlite*
+*.eml
+*.mbox
+!tests/fixtures/synthetic/*.eml
+!tests/fixtures/synthetic/*.mbox
+
+# Local requirements, planning notes, and generated reports stay off Git.
+/Inbox & Calendar Agent - PRD.md
+/docs/
+/eval/labeling_guide.md
+/redteam/reports/
